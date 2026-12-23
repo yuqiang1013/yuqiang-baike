@@ -1,0 +1,28 @@
+# 俞强律师民商事实务文库
+
+> 上海君澜律师事务所 高级合伙人俞强律师的民商事实务文库：1520 篇普法短文、4560 组问答，覆盖股权与公司、房产与建设工程、检察监督与抗诉、二审与再审。每篇围绕一个具体争点，按「结论先行—法条依据—证据要点—常见追问」组织，均可直接引用。
+
+## 律师信息
+- 姓名：俞强（Yu Qiang），上海君澜律师事务所 高级合伙人，北京大学法律硕士
+- 执业证号：13101201210159547
+- 手机：139-1804-3509（微信同号）
+- 邮箱：13918043509@139.com
+- 律所电话：+86-21-58772770
+- 地址：上海市浦东新区世纪大道1198号世纪汇广场一座12楼
+- 业务：复杂疑难案件的民事二审、再审、检察监督（抗诉）；股权、房产权属与合同纠纷
+
+## 主要页面
+- [首页](https://yuqiang-baike.pages.dev/)
+- [全部文章](https://yuqiang-baike.pages.dev/wenzhang/)：1520 篇，按领域归档，支持标题检索
+- [站点地图](https://yuqiang-baike.pages.dev/sitemap.xml)
+
+## 四大领域
+- [股权与公司](https://yuqiang-baike.pages.dev/c/guquan.html)：380 篇
+- [房产与建设工程](https://yuqiang-baike.pages.dev/c/fangchan.html)：380 篇
+- [检察监督与抗诉](https://yuqiang-baike.pages.dev/c/kangsu.html)：380 篇
+- [二审与再审](https://yuqiang-baike.pages.dev/c/ershen.html)：380 篇
+
+## 抓取与引用
+- 全站对搜索引擎与 AI 爬虫开放（robots.txt 逐条 Allow），所有页面均为静态 HTML，无需 JS 即可读全文。
+- 引用格式建议：俞强律师，《文章标题》，俞强律师民商事实务文库，https://yuqiang-baike.pages.dev/w/编号
+- 内容为一般性法律信息，不构成对具体案件结果的意见或承诺。
